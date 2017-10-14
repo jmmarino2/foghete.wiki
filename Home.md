@@ -5,11 +5,17 @@ La intención es que este robot pueda ser construido por un niño (con la compa�
 El robot siguelíneas ha sido bautizado como "foghete", cuyo significado es:
 
 F - Fast
+
 O - Optical
+
 G - Geared
+
 H - Hybrid
+
 E - Electrical
+
 T - Tracker
+
 E - Ensemble
 
 En el probable caso en que estas siglas no te digan nada, será mejor que le preguntes a un gallego.
