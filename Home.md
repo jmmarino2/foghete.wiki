@@ -18,6 +18,6 @@ T - Tracker
 
 E - Ensemble
 
-En el probable caso en que estas siglas no te digan nada, será mejor que le preguntes a un gallego.
+En el (muy) probable caso en que estas siglas no te digan nada, será mejor que le preguntes a un gallego.
 
 
