@@ -15,18 +15,18 @@
 ***
 + [02.-Esquemas](https://github.com/jmmarino2/foghete/wiki/02.-Esquemas)
 + * [02.01.-Foghete básico con dos sensores](https://github.com/jmmarino2/foghete/wiki/02.01.-Foghete-basicoEnsamblaje-del-chasis-y-ubicaci%C3%B3n-de-los-componentes)
-+ * [02.02.-Cableado](https://github.com/jmmarino2/foghete/wiki/02.02.-Cableado)
++ * [02.02.-Foghete completo con cinco sensores](https://github.com/jmmarino2/foghete/wiki/02.02.-Cableado)
 
 ***
-+ [02.-Montaje](https://github.com/jmmarino2/foghete/wiki/02.-Montaje)
-+ * [02.01.-Ensamblaje del chasis y ubicación de los componentes](https://github.com/jmmarino2/foghete/wiki/02.01.-Ensamblaje-del-chasis-y-ubicaci%C3%B3n-de-los-componentes)
-+ * [02.02.-Cableado](https://github.com/jmmarino2/foghete/wiki/02.02.-Cableado)
++ [03.-Montaje](https://github.com/jmmarino2/foghete/wiki/03.-Montaje)
++ * [03.01.-Ensamblaje del chasis y ubicación de los componentes](https://github.com/jmmarino2/foghete/wiki/03.01.-Ensamblaje-del-chasis-y-ubicaci%C3%B3n-de-los-componentes)
++ * [03.02.-Cableado](https://github.com/jmmarino2/foghete/wiki/03.02.-Cableado)
 
 ***
-+ [03.-Programación](https://github.com/jmmarino2/foghete/wiki/03.-Programaci%C3%B3n)
-+ * [03.01.-Primeros pasos. It's alive!](https://github.com/jmmarino2/foghete/wiki/03.01.-Primeros-pasos.-It's-alive!)
-+ * [03.02.-Prueba de los sensores IR](https://github.com/jmmarino2/foghete/wiki/03.02.-Prueba-de-los-sensores-IR)
-+ * [03.03.-Probando el control de sentido y velocidad](https://github.com/jmmarino2/foghete/wiki/03.02.-Prueba-de-los-sensores-IR)
-+ * [03.04.-Primer intento de seguimiento](https://github.com/jmmarino2/foghete/wiki/03.04.-Primer-intento-de-seguimiento)
-+ * [03.05.-Mejorando el comportamiento](https://github.com/jmmarino2/foghete/wiki/03.05.-Mejorando-el-comportamiento)
-+ * [03.06.-Cuatro ojos ven más que dos?](https://github.com/jmmarino2/foghete/wiki/03.06.-Cuatro-ojos-ven-m%C3%A1s-que-dos%3F)
++ [04.-Programación](https://github.com/jmmarino2/foghete/wiki/04.-Programaci%C3%B3n)
++ * [04.01.-Primeros pasos. It's alive!](https://github.com/jmmarino2/foghete/wiki/04.01.-Primeros-pasos.-It's-alive!)
++ * [04.02.-Prueba de los sensores IR](https://github.com/jmmarino2/foghete/wiki/04.02.-Prueba-de-los-sensores-IR)
++ * [04.03.-Probando el control de sentido y velocidad](https://github.com/jmmarino2/foghete/wiki/04.02.-Prueba-de-los-sensores-IR)
++ * [04.04.-Primer intento de seguimiento](https://github.com/jmmarino2/foghete/wiki/04.04.-Primer-intento-de-seguimiento)
++ * [04.05.-Mejorando el comportamiento](https://github.com/jmmarino2/foghete/wiki/04.05.-Mejorando-el-comportamiento)
++ * [04.06.-Cuatro ojos ven más que dos?](https://github.com/jmmarino2/foghete/wiki/04.06.-Cuatro-ojos-ven-m%C3%A1s-que-dos%3F)
