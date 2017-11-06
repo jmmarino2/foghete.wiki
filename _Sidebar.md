@@ -13,6 +13,11 @@
 + * * [01.05.02.-Encoders](https://github.com/jmmarino2/foghete/wiki/01.05.02.-Encoders)
 
 ***
++ [02.-Esquemas](https://github.com/jmmarino2/foghete/wiki/02.-Esquemas)
++ * [02.01.-Foghete básico con dos sensores](https://github.com/jmmarino2/foghete/wiki/02.01.-Foghete-basicoEnsamblaje-del-chasis-y-ubicaci%C3%B3n-de-los-componentes)
++ * [02.02.-Cableado](https://github.com/jmmarino2/foghete/wiki/02.02.-Cableado)
+
+***
 + [02.-Montaje](https://github.com/jmmarino2/foghete/wiki/02.-Montaje)
 + * [02.01.-Ensamblaje del chasis y ubicación de los componentes](https://github.com/jmmarino2/foghete/wiki/02.01.-Ensamblaje-del-chasis-y-ubicaci%C3%B3n-de-los-componentes)
 + * [02.02.-Cableado](https://github.com/jmmarino2/foghete/wiki/02.02.-Cableado)
