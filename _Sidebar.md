@@ -15,7 +15,7 @@
 ***
 + [02.-Esquemas](https://github.com/jmmarino2/foghete/wiki/02.-Esquemas)
 + * [02.01.-Foghete básico con dos sensores](https://github.com/jmmarino2/foghete/wiki/02.01.-Foghete-basicoEnsamblaje-del-chasis-y-ubicaci%C3%B3n-de-los-componentes)
-+ * [02.02.-Foghete completo con cinco sensores](https://github.com/jmmarino2/foghete/wiki/02.02.-Cableado)
++ * [02.02.-Foghete completo con cinco sensores](https://github.com/jmmarino2/foghete/wiki/asdfasdf)
 
 ***
 + [03.-Montaje](https://github.com/jmmarino2/foghete/wiki/03.-Montaje)
