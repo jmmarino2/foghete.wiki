@@ -30,5 +30,5 @@
 + * [04.04.-Primer intento de seguimiento](https://github.com/jmmarino2/foghete/wiki/04.04.-Primer-intento-de-seguimiento)
 + * [04.05.-Mejorando el comportamiento](https://github.com/jmmarino2/foghete/wiki/04.05.-Mejorando-el-comportamiento)
 + * [04.06.-Cuatro ojos ven más que dos?](https://github.com/jmmarino2/foghete/wiki/04.06.-Cuatro-ojos-ven-m%C3%A1s-que-dos%3F)
-+ * [04.07.-Venga, que estamos en racha: 5 sensores](https://github.com/jmmarino2/foghete/wiki/04.07.-asdfasdf)
++ * [04.07.-Venga, que estamos en racha: 5 sensores](https://github.com/jmmarino2/foghete/wiki/04.07.-Venga,-que-estamos-en-racha:-5-sensores)
 + * [04.08.-¿Ha dicho alguien algo sobre control PID?](https://github.com/jmmarino2/foghete/wiki/04.07.-asdfasdf)
