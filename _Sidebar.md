@@ -33,3 +33,9 @@
 + * [04.06.-Cuatro ojos ven más que dos?](https://github.com/jmmarino2/foghete/wiki/04.06.-Cuatro-ojos-ven-m%C3%A1s-que-dos%3F)
 + * [04.07.-Venga, que estamos en racha: 5 sensores](https://github.com/jmmarino2/foghete/wiki/04.07.-Venga,-que-estamos-en-racha:-5-sensores)
 + * [04.08.-¿Ha dicho alguien algo sobre control PID?](https://github.com/jmmarino2/foghete/wiki/04.08.-%C2%BFAlguien-ha-dicho-algo-sobre-control-PID%3F)
+
+***
++ [05.-Cuestiones prácticas](https://github.com/jmmarino2/foghete/wiki/05.-Cuestiones-pr%C3%A1cticas)
++ * [05.01.-Arranque y parada](https://github.com/jmmarino2/foghete/wiki/05.01.-Arranque-y-parada)
++ * [05.02.-Control de velocidad](https://github.com/jmmarino2/foghete/wiki/05.02.-Control-de-velocidad)
+
