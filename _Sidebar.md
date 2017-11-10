@@ -21,7 +21,7 @@
 + [03.-Montaje](https://github.com/jmmarino2/foghete/wiki/03.-Montaje)
 + * [03.01.-Ensamblaje del chasis y ubicación de los componentes](https://github.com/jmmarino2/foghete/wiki/03.01.-Ensamblaje-del-chasis-y-ubicaci%C3%B3n-de-los-componentes)
 + * [03.02.-Cableado](https://github.com/jmmarino2/foghete/wiki/03.02.-Cableado)
-+ * [03.03.-Fotos del montaje](https://github.com/jmmarino2/foghete/wiki/03.03.-Fotos del montaje)
++ * [03.03.-Fotos del montaje](https://github.com/jmmarino2/foghete/wiki/03.03.-Fotos-del-montaje)
 
 ***
 + [04.-Programación](https://github.com/jmmarino2/foghete/wiki/04.-Programaci%C3%B3n)
